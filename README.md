@@ -1,0 +1,1 @@
+# fortipam-vault-tool
